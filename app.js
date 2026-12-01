@@ -13,7 +13,7 @@
     el.setAttribute("aria-label", el.textContent.replace(/\s+/g, " ").trim()); corta(el);
     gsap.from($$(".wi", el), { yPercent: 110, rotate: 6, duration: .8, ease: "back.out(1.8)", stagger: .05, scrollTrigger: { trigger: el, start: "top 88%", toggleActions: "play none none reset" } });
   });
-  if (!R && G) $$(".prato, .voz, .af-maquina, .hist-img, .tela, details").forEach((el, i) => gsap.from(el, { y: 50, opacity: 0, duration: .8, ease: "back.out(1.4)", delay: (i % 3) * .07, clearProps: "opacity", scrollTrigger: { trigger: el, start: "top 90%", toggleActions: "play none none reset" } }));
+  if (!R && G) $$(".prato, .voz, .af-maquina, .hist-img, .tela, details, .rede").forEach((el, i) => gsap.from(el, { y: 50, opacity: 0, duration: .8, ease: "back.out(1.4)", delay: (i % 3) * .07, clearProps: "opacity", scrollTrigger: { trigger: el, start: "top 90%", toggleActions: "play none none reset" } }));
 
   /* menu */
   { const topo = $(".topo"), hamb = $(".hamb"), gav = $("#gaveta"); let y0 = scrollY;

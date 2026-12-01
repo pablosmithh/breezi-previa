@@ -221,6 +221,24 @@ summary::after{content:"+";position:absolute;right:20px;top:50%;width:34px;heigh
 details[open] summary::after{transform:rotate(45deg)}
 details p{padding:0 24px 24px;font-size:16.5px;color:var(--suave)}
 
+/* ============ REDES ============ */
+.redes{background:var(--creme2)}
+.redes-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:center}
+.redes-txt h2{margin-top:18px;font-size:clamp(40px,4.6vw,76px)}
+.redes-cards{display:grid;gap:16px}
+.rede{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:18px;padding:20px 22px;border:2px solid var(--cafe);border-radius:28px;background:#fff;box-shadow:0 8px 0 var(--cafe);transition:transform .3s var(--mola),box-shadow .3s}
+.rede-ic{display:grid;place-items:center;width:64px;height:64px;border-radius:20px;color:#fff}
+.rede.ig .rede-ic{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fd5949 45%,#d6249f 60%,#285AEB 90%)}
+.rede.tt .rede-ic{background:#111;color:#fff;box-shadow:-3px -3px 0 #25F4EE inset,3px 3px 0 #FE2C55 inset}
+.rede-t{display:grid;gap:2px}.rede-t b{font:800 clamp(26px,2.4vw,34px)/1 var(--tit);font-stretch:82%}.rede-t span{font-size:16px;color:var(--suave);font-weight:600}
+.rede-bt{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;border-radius:999px;background:var(--cafe);color:var(--creme);font-weight:700;font-size:15px}
+@media (hover:hover){.rede:hover{transform:translateY(-5px) rotate(-1deg)}.rede.ig:hover{box-shadow:0 13px 0 #d6249f}.rede.tt:hover{box-shadow:0 13px 0 #FE2C55}.rede:hover .seta{transform:translateX(4px)}}
+.rede:active{transform:scale(.97)}
+.rodape-redes{display:flex;gap:10px;margin-top:6px}
+.rodape-redes a{display:grid!important;place-items:center;width:46px;height:46px;min-height:0!important;border-radius:50%;background:rgba(255,244,230,.1);color:var(--creme)!important;transition:background .2s,transform .2s var(--mola)}
+.rodape-redes a:hover{background:var(--lar);transform:translateY(-3px)}
+.gaveta-redes{display:flex;gap:10px}.gaveta-redes a{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;border-radius:999px;background:rgba(34,21,15,.2);font-weight:700}
+
 /* ============ FINAL + RODAPÉ ============ */
 .final{background:var(--queijo);padding:clamp(70px,9vw,130px) var(--g)}
 .final-g{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:30px}
@@ -252,6 +270,7 @@ details p{padding:0 24px 24px;font-size:16.5px;color:var(--suave)}
   .rota-linha{left:26px;right:auto;top:0;bottom:0;width:6px;height:auto}.rota-linha i{transform-origin:top;transform:scaleY(var(--p,0))}.rota-caixa{left:50%;top:calc(var(--p,0)*100%)}
   .rota-pontos{grid-template-columns:1fr;padding:0 0 0 76px;gap:30px}
   .vozes{grid-template-columns:1fr}.voz:nth-child(3n+2){transform:none}
+  .redes-g{grid-template-columns:minmax(0,1fr)}
   .duvidas .cab{position:static}
   .rodape-g{grid-template-columns:1fr 1fr}.rodape-m{grid-column:1/-1}
 }
@@ -264,6 +283,7 @@ details p{padding:0 24px 24px;font-size:16.5px;color:var(--suave)}
   .af-modos{display:flex}.af-modos button{flex:1;padding:0 10px}
   .kits-palco{aspect-ratio:1/1.05;border-radius:30px}.kit-bts button{min-height:64px;font-size:18px}
   .kit-fim .bt{flex:1 1 100%}
+  .rede{grid-template-columns:auto 1fr;padding:16px 18px;gap:14px}.rede-ic{width:56px;height:56px;border-radius:17px}.rede-bt{grid-column:1/-1;justify-content:center}
   .final .bt.grande{width:100%;white-space:normal;text-align:center;line-height:1.2}
   .previa{left:10px;bottom:12px;padding:7px 11px}.previa span{display:none}
   .lk{display:inline-flex;align-items:center;min-height:42px}
